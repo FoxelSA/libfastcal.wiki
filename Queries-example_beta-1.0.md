@@ -33,7 +33,7 @@ When queries are done, the descriptor release function is called to unallocate m
 
 ## Implemented methods
 
-Depending on queried calibration data value, the method prototype is slightly different. This section provides the list of implemented methods and their prototypes. So as to better understand this section, the following library _typedefs_ are given : 
+Depending on queried calibration data value, the method prototype is slightly different. This section provides the list of implemented methods and their prototypes. So as to better understand this section, the following library _typedefs_ are remainded : 
 
 ```c
 typedef unsigned char lf_Char_t;
