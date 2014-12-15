@@ -98,7 +98,7 @@ and the methods list is :
 The prototype of these methods is simply : 
 
 ```c
-lf_Real_t lf_query_[key]( lf_Size_t lfChannel, lf_Descriptor_t * lfDesc );
+lf_Size_t lf_query_[key]( lf_Size_t lfChannel, lf_Descriptor_t * lfDesc );
 ```
 
 and the implemented methods are : 
