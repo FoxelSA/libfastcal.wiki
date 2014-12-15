@@ -8,6 +8,8 @@ The _libfastcal_ library allows to perform queries on [Elphel](http://www3.elphe
 
 * [Queries on calibration data](Queries example_beta 1.0)
 
+The library always answer queries using standard units. As a remainder, distance are given in meters, angles in radians and image position are provided in pixels that can be floating point values.
+
 ## Development
 
 The _libfastcal_ current release is 1.0 (v1.0). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
