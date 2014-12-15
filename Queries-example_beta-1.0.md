@@ -46,11 +46,9 @@ typedef long int      lf_Size_t;
 For these values, the prototype is : 
 
 ```c
-lf_Char_t *
-lf_query_[keyname](
-    lf_Descriptor_t const * const lfDesc
-);
+lf_Char_t * lf_query_[keyname]( lf_Descriptor_t const * const lfDesc );
 ```
+
 and the available methods are : 
 
     lf_query_camera                Camera MAC address
@@ -58,7 +56,15 @@ and the available methods are :
     lf_query_imu                   Camera IMU device model
     lf_query_gps                   Camera GPS reciever model
 
-and the integer methods : 
+### Camera integer values
+
+In this case, the prototype is : 
+
+```c
+lf_Size_t * lf_query_[keyname]( lf_Descriptor_t const * const lfDesc );
+```
+
+and the available methods are : 
 
     lf_query_modules               Camera module count
     lf_query_channels              Camera sensor count
