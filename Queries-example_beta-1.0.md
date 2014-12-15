@@ -13,13 +13,17 @@ Considering an [Elphel](http://www3.elphel.com/) camera device implemented in th
 lf_Descriptor_t lfDesc;
 
 /* Value that recieve queried calibration data */
-lf_Real_t lfValue = 0.0;
+lf_Size_t lfValue1 = 0;
+lf_Real_t lfValue2 = 0.0;
 
 /* Creation and verification of the descriptor */
 if ( lf_parse( "AA:BB:CC:DD:EE:FF", "/data/", & lfDesc ) == LF_TRUE ) {
 
+    /* Query number of camera modules */
+    lfValue1 = lf_query_modules( & lfDesc );
+
     /* Query focal length of channel 8 */
-    lfValue = lf_query_focalLength( 8, & lfDesc );
+    lfValue2 = lf_query_focalLength( 8, & lfDesc );
 
     /* Release descriptor */
     lf_release( & lfDesc );
