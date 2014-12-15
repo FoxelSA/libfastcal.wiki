@@ -14,7 +14,7 @@ lf_query_[data_name](
 );
 ```
 
-If the queried calibration data is made on sensor calibration values, the prototype is then : 
+If the queried calibration data is made on sensor calibration values, the prototype is : 
 
 ```c
 lf_query_[data_name]( 
