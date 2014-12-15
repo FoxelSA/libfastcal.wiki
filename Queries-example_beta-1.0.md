@@ -10,7 +10,7 @@ As a demonstration, one considers an [Elphel](http://www3.elphel.com/) with MAC 
 /* Key/value-file descriptor */
 lf_Descriptor_t lfDesc;
 
-/* Value that recieve queried calibration data */
+/* Values that recieve queried calibration data */
 lf_Size_t lfValue1 = 0;
 lf_Real_t lfValue2 = 0.0;
 
