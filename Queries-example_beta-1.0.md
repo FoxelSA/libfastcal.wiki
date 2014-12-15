@@ -1,33 +1,10 @@
 ## Overview
 
-This page gives an example of usage for calibration data access through _libfastcal_. In order to perform queries on data, the library has to load the key/value-file that contains the calibration data. The library builds the key/value-file descriptor that is requested by the query methods. When queries are made, the library provides a function to delete the descriptor.
-
-Moreover, the calibration key/value-file has to be located as defined by the Foxel data storage standards.
-
-## Prototypes
-
-Depending on queried calibration data, the method prototype is different. Considering query on calibration data that does not belong to a camera sensor : 
-
-```c
-lf_query_[data_name]( 
-    lf_Descriptor_t const * const lfDesc 
-);
-```
-
-If the queried calibration data is made on sensor calibration values, the prototype is : 
-
-```c
-lf_query_[data_name]( 
-    lf_Size_t const lfChannel, 
-    lf_Descriptor_t const * const lfDesc
-);
-```
-
-The returned type depends on queried calibration data value. The _methods_ section below gives the list of available methods.
+This page gives an example of usage for calibration data access through _libfastcal_. In order to perform queries on data, the library has to load the key/value-file that contains the calibration data. The library builds the key/value-file descriptor that is required by the query methods. When queries are made, the library provides a function to release the descriptor.
 
 ## Demonstration
 
-Considering an [Elphel](http://www3.elphel.com/) camera device implemented in the standard storage structure with MAC address _AA:BB:CC:DD:EE:FF_, the following code gives an example of calibration data access through _libfastcal_ and a standard data structure mount point _/data/_ : 
+As a demonstration, one considers an [Elphel](http://www3.elphel.com/) with MAC address _AA:BB:CC:DD:EE:FF_ and considering a standard storage structure mounted on _/data/_. The following code shows how to create the key/value-file descriptor and how to perform queries : 
 
 ```c
 /* Key/value-file descriptor */
@@ -51,6 +28,8 @@ if ( lf_parse( "AA:BB:CC:DD:EE:FF", "/data/", & lfDesc ) == LF_TRUE ) {
 
 }
 ```
+
+When queries are made, the descriptor release function is called to unallocate memory.
 
 ## Methods
 
