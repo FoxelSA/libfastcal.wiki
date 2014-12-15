@@ -1,6 +1,6 @@
 ## Overview - libfastcal 1.0
 
-The _libfastcal_ library provides fast camera calibration data access in the fastest and simplest possible way. The library expects a standardized directories structure and a key/value-files for each camera that contains the calibration data values that library clients want to obtain.
+The _libfastcal_ library provides fast camera calibration data access in the fastest and simplest possible way. The library expects a standardized directories structure and a key/value-files for each camera that contains the calibration data values that library clients want to access.
 
 ## Presentation
 
