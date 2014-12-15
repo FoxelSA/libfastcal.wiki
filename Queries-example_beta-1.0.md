@@ -33,7 +33,19 @@ When queries are made, the descriptor release function is called to unallocate m
 
 ## Implemented methods
 
-This section gives the list of implemented methods. Starting with calibration data of type string that does not belong to a camera sensor : 
+Depending on queried calibration data value, the method prototype is slightly different. This section provides the list of implemented methods and their prototypes.
+
+### Camera string values
+
+For these values, the prototype is : 
+
+```c
+lf_Char_t *
+lf_query_[keyname](
+    lf_Descriptor_t const * const lfDesc
+);
+```
+and the available methods are : 
 
     lf_query_camera                Camera MAC address
     lf_query_model                 Camera model
