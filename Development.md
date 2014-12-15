@@ -4,5 +4,5 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 1.0 - Release 1.0 (v1.0)**
 
-* [Home page of release 1.0 (v1.0)](Home_beta 1.0)
+* [Home page of release 1.0 (v1.0)](Home)
 * [Queries example](Queries example)
