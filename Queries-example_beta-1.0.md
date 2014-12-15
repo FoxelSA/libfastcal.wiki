@@ -46,7 +46,7 @@ typedef long int      lf_Size_t;
 For these values, the prototype is : 
 
 ```c
-lf_Char_t * lf_query_[keyname]( lf_Descriptor_t const * const lfDesc );
+lf_Char_t * lf_query_[keyname]( lf_Descriptor_t * lfDesc );
 ```
 
 and the available methods are : 
@@ -61,15 +61,23 @@ and the available methods are :
 In this case, the prototype is : 
 
 ```c
-lf_Size_t * lf_query_[keyname]( lf_Descriptor_t const * const lfDesc );
+lf_Size_t lf_query_[keyname]( lf_Descriptor_t * lfDesc );
 ```
 
 and the available methods are : 
 
-    lf_query_modules               Camera module count
-    lf_query_channels              Camera sensor count
+    lf_query_modules               Camera modules count
+    lf_query_channels              Camera sensors count
 
-The calibration data that belong to a camera sensor and in floating point values : 
+### Sensor floating point values
+
+In this case, the methods expects the sensor index : 
+
+```c
+lf_Real_t lf_query_[keyname]( lf_Size_t lfChannel lf_Descriptor_t * lfDesc );
+```
+
+and the methods list is : 
 
     lf_query_focalLength           Sensor lense focal length
     lf_query_azimuth               Sight azimuth angle
