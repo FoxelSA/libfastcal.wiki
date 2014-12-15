@@ -1,6 +1,6 @@
 ## Overview
 
-This page gives an example of usage of _libfastcal_ for calibration data access. In order to perform queries on data, the library has to load the key/value-file that contains the calibration data. The library builds the key/value-file descriptor that is required by the query methods. When queries are made, the library provides a function to release the descriptor.
+This page gives an example of usage of _libfastcal_ for calibration data access. In order to perform queries on data, the library has to load the key/value-file that contains the calibration data. The library builds the key/value-file descriptor that is required by the query methods. When queries are done, the library provides a function to release the descriptor.
 
 ## Demonstration
 
