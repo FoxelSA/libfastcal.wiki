@@ -4,7 +4,7 @@ The _libfastcal_ library provides fast camera calibration data access in the fas
 
 ## Presentation
 
-The _libfastcal_ library allows to perform queries on [Elphel](http://www3.elphel.com/) camera using methods for each data values. The following page gives a demonstration of library usage : 
+The _libfastcal_ library allows to perform queries on camera calibration data using methods for each data values. The library is built in order to minimize as much as possible the required operation for each access using already queried values caches. The following page gives a demonstration of library usage : 
 
 * [Queries on calibration data](Queries example_beta 1.0)
 
