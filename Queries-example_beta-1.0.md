@@ -29,7 +29,7 @@ if ( lf_parse( "AA:BB:CC:DD:EE:FF", "/data/", & lfDesc ) == LF_TRUE ) {
 }
 ```
 
-When queries are made, the descriptor release function is called to unallocate memory.
+When queries are done, the descriptor release function is called to unallocate memory.
 
 ## Implemented methods
 
