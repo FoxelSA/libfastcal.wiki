@@ -109,3 +109,5 @@ and the implemented methods are :
     lf_query_YPosition             Tile y-position in panorama
     lf_query_pixelCorrectionWidth  Sensor width
     lf_query_pixelCorrectionHeight Sensor height
+
+In case of non-string values, as the descriptor is released, only values that have already been cached through a previous query can still be accessed.
