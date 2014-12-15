@@ -20,7 +20,7 @@ if ( lf_parse( "AA:BB:CC:DD:EE:FF", "/data/", & lfDesc ) == LF_TRUE ) {
     /* Query number of camera modules */
     lfValue1 = lf_query_modules( & lfDesc );
 
-    /* Query focal length of channel 8 */
+    /* Query focal length of camera sensor 8 */
     lfValue2 = lf_query_focalLength( 8, & lfDesc );
 
     /* Release descriptor */
