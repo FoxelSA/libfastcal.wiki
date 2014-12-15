@@ -8,7 +8,7 @@ The _libfastcal_ library allows to perform queries on camera calibration data us
 
 * [Queries on calibration data](Queries example_beta 1.0)
 
-The library always answer queries using standard units. As a remainder, distance are given in meters, angles in radians and image position are provided in pixels.
+The library always answer queries using standard units. As a remainder, distance are given in meters, angles in radians and image positions and sizes are provided in pixels.
 
 ## Development
 
