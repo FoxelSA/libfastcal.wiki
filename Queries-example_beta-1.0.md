@@ -73,7 +73,7 @@ and the available methods are :
 
 ### Sensor floating point values
 
-In this case, the methods expects the sensor index : 
+In this case, the methods expect the sensor index : 
 
 ```c
 lf_Real_t lf_query_[key]( lf_Size_t lfChannel, lf_Descriptor_t * lfDesc );
