@@ -1,7 +1,7 @@
 <br>
 &nbsp; [Home](Home)
 
-&nbsp; Section : Usage example
+&nbsp; Section : Calibration queries
 
  * [Queries on calibration data](Queries example)
 
