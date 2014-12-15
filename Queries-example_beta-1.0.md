@@ -4,7 +4,7 @@ This page gives an example of usage for calibration data access through _libfast
 
 ## Demonstration
 
-As a demonstration, one considers an [Elphel](http://www3.elphel.com/) with MAC address _AA:BB:CC:DD:EE:FF_ and considering a standard storage structure mounted on _/data/_. The following code shows how to create the key/value-file descriptor and how to perform queries : 
+As a demonstration, one considers an [Elphel](http://www3.elphel.com/) camera device with MAC address _AA:BB:CC:DD:EE:FF_ and considering a standard storage structure mounted on _/data/_. The following code shows how to create the key/value-file descriptor and how to perform queries : 
 
 ```c
 /* Key/value-file descriptor */
