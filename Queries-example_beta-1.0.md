@@ -56,25 +56,25 @@ if ( lf_parse( "AA:BB:CC:DD:EE:FF", "/data/", & lfDesc ) == LF_TRUE ) {
 
 This section gives the list of implemented methods. Starting with calibration data of type string that does not belong to a camera sensor : 
 
-    lf_query_camera    Camera MAC address
-    lf_query_model     Camera model
-    lf_query_imu       Camera IMU device model
-    lf_query_gps       Camera GPS reciever model
+    lf_query_camera                Camera MAC address
+    lf_query_model                 Camera model
+    lf_query_imu                   Camera IMU device model
+    lf_query_gps                   Camera GPS reciever model
 
 and the integer methods : 
 
-    lf_query_modules   Camera module count
-    lf_query_channels  Camera sensor count
+    lf_query_modules               Camera module count
+    lf_query_channels              Camera sensor count
 
 The calibration data that belong to a camera sensor and in floating point values : 
 
-    lf_query_focalLength
-    lf_query_azimuth
-    lf_query_elevation
-    lf_query_heading
-    lf_query_pixelSize
-    lf_query_px0
-    lf_query_py0
+    lf_query_focalLength           Sensor lense focal length
+    lf_query_azimuth               Sight azimuth angle
+    lf_query_elevation             Sight elevation angle
+    lf_query_heading               Sight azimuth angle correction
+    lf_query_pixelSize             Pixel size
+    lf_query_px0                   Principal point on equirectangular tile
+    lf_query_py0                   Principal point on equirectangular tile
     lf_query_roll                  Sight roll angle
     lf_query_radius                Radius of lense center in camera frame
     lf_query_height                Height of lense center in camera frame
