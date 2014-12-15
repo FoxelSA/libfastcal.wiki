@@ -43,7 +43,7 @@ typedef long int      lf_Size_t;
 
 ### Camera string values
 
-For these values, the prototype is : 
+For query on string values, the method prototype is : 
 
 ```c
 lf_Char_t * lf_query_[key]( lf_Descriptor_t * lfDesc );
