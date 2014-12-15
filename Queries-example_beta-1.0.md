@@ -56,7 +56,7 @@ and the available methods are :
     lf_query_imu                   Camera IMU device model
     lf_query_gps                   Camera GPS reciever model
 
-Note that as descriptor is released, pointers provided by those methods are invalid.
+As descriptor is released, pointers provided by those methods are invalid and should not be used anymore.
 
 ### Camera integer values
 
