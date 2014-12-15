@@ -46,7 +46,7 @@ typedef long int      lf_Size_t;
 For these values, the prototype is : 
 
 ```c
-lf_Char_t * lf_query_[keyname]( lf_Descriptor_t * lfDesc );
+lf_Char_t * lf_query_[key]( lf_Descriptor_t * lfDesc );
 ```
 
 and the available methods are : 
@@ -61,7 +61,7 @@ and the available methods are :
 In this case, the prototype is : 
 
 ```c
-lf_Size_t lf_query_[keyname]( lf_Descriptor_t * lfDesc );
+lf_Size_t lf_query_[key]( lf_Descriptor_t * lfDesc );
 ```
 
 and the available methods are : 
@@ -74,7 +74,7 @@ and the available methods are :
 In this case, the methods expects the sensor index : 
 
 ```c
-lf_Real_t lf_query_[keyname]( lf_Size_t lfChannel lf_Descriptor_t * lfDesc );
+lf_Real_t lf_query_[key]( lf_Size_t lfChannel, lf_Descriptor_t * lfDesc );
 ```
 
 and the methods list is : 
@@ -90,3 +90,20 @@ and the methods list is :
     lf_query_radius                Radius of lense center in camera frame
     lf_query_height                Height of lense center in camera frame
     lf_query_entrancePupilForward  Sensor distance to focal point
+
+### Sensor integer values 
+
+The prototype of these methods is simply : 
+
+```c
+lf_Real_t lf_query_[key]( lf_Size_t lfChannel, lf_Descriptor_t * lfDesc );
+```
+
+and the implemented methods are : 
+
+    lf_query_ImageFullWidth        Equirectangular panorama width
+    lf_query_ImageFullLength       Equirectangular panorama height
+    lf_query_XPosition             Tile x-position in panorama
+    lf_query_YPosition             Tile y-position in panorama
+    lf_query_pixelCorrectionWidth  Sensor width
+    lf_query_pixelCorrectionHeight Sensor height
