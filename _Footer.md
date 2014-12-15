@@ -1,0 +1,1 @@
+Documentation under [CC BY-SA license](http://foxel.ch/license) (c) 2013-2014 [FOXEL SA](http://foxel.ch/)
