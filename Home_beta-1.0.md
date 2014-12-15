@@ -4,7 +4,7 @@ The _libfastcal_ library provides camera calibration data access in the fastest 
 
 ## Presentation
 
-The _libfastcal_ library allows to perform queries on camera calibration data using methods for each data values. The library is built in order to minimize as much as possible the required operations for each value access using caches. The following page gives a demonstration of library usage : 
+The _libfastcal_ library allows to perform queries on camera calibration data using methods for each data value. The library is built in order to minimize as much as possible the required operations for each value access using caches. The following page gives a demonstration of library usage : 
 
 * [Queries on calibration data](Queries example_beta 1.0)
 
