@@ -9,10 +9,19 @@ Moreover, the calibration key/value-file has to be located as defined by the Fox
 Considering an [Elphel](http://www3.elphel.com/) camera device implemented in the standard storage structure with MAC address _AA:BB:CC:DD:EE:FF_, the following code gives an example of calibration data access through _libfastcal_ and a standard data structure mount point _/data/_ : 
 
 ```c
+/* Key/value-file descriptor */
 lf_Descriptor_t lfDesc;
 
+/* Value that recieve queried calibration data */
+lf_Real_t lfValue = 0.0;
+
+/* Creation and verification of the descriptor */
 if ( lf_parse( "AA:BB:CC:DD:EE:FF", "/data/", & lfDesc ) == LF_TRUE ) {
 
+    /* Query focal length of channel 8 */
+    lfValue = lf_query_focalLength( 8, & lfDesc );
+
+    /* Release descriptor */
     lf_release( & lfDesc );
 
 }
