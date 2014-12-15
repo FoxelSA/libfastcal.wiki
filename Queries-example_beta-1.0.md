@@ -6,7 +6,7 @@ Moreover, the calibration key/value-file has to be located as defined by the Fox
 
 ## Demonstration
 
-Considering an [Elphel](http://www3.elphel.com/) camera device implemented in the standard storage structure, the following code gives an example of calibration data access through _libfastcal_ : 
+Considering an [Elphel](http://www3.elphel.com/) camera device implemented in the standard storage structure with MAC address _AA:BB:CC:DD:EE:FF_, the following code gives an example of calibration data access through _libfastcal_ and a standard data structure mount point _/data/_ : 
 
 ```c
 lf_Descriptor_t lfDesc;
