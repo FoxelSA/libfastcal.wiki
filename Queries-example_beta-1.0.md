@@ -9,11 +9,11 @@ Moreover, the calibration key/value-file has to be located as defined by the Fox
 Considering an [Elphel](http://www3.elphel.com/) camera device implemented in the standard storage structure, the following code gives an example of calibration data access through _libfastcal_ : 
 
 ```c
-    lf_Descriptor_t lfDesc;
+lf_Descriptor_t lfDesc;
 
-    if ( lf_parse( argv[1], argv[2], & lfDesc ) == LF_TRUE ) {
+if ( lf_parse( "AA:BB:CC:DD:EE:FF", "/data/", & lfDesc ) == LF_TRUE ) {
 
-         lf_release( & lfDesc );
+    lf_release( & lfDesc );
 
-    }
+}
 ```
