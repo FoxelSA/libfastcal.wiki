@@ -23,6 +23,8 @@ lf_query_[data_name](
 );
 ```
 
+The returned type depends on queried calibration data value.
+
 ## Demonstration
 
 Considering an [Elphel](http://www3.elphel.com/) camera device implemented in the standard storage structure with MAC address _AA:BB:CC:DD:EE:FF_, the following code gives an example of calibration data access through _libfastcal_ and a standard data structure mount point _/data/_ : 
