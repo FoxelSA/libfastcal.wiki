@@ -1,6 +1,6 @@
 ## Overview - libfastcal 1.0
 
-The _libfastcal_ library provides fast Elphel camera calibration data access in the most fast and simple possible way. The library expects key/value-files for each camera that contains the calibration data that library users want to access.
+The _libfastcal_ library provides fast camera calibration data access in the most fast and simple possible way. The library expects key/value-files for each camera that contains the camera calibration data that library clients want to access.
 
 ## Presentation
 
