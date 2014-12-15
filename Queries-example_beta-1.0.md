@@ -31,7 +31,7 @@ if ( lf_parse( "AA:BB:CC:DD:EE:FF", "/data/", & lfDesc ) == LF_TRUE ) {
 
 When queries are made, the descriptor release function is called to unallocate memory.
 
-## Methods
+## Implemented methods
 
 This section gives the list of implemented methods. Starting with calibration data of type string that does not belong to a camera sensor : 
 
