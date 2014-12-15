@@ -4,6 +4,20 @@ This page gives an example of usage for calibration data access through _libfast
 
 Moreover, the calibration key/value-file has to be located as defined by the Foxel data storage standards.
 
+## Prototypes
+
+Depending on queried calibration data, the method prototype is different. Considering query on calibration data that does not correspond to a sensor the prototype is : 
+
+```c
+lf_query_[data_name]( lf_Descriptor_t const * const lfDesc );
+```
+
+If the queried calibration data is made on sensor calibration values, the prototype is then : 
+
+```c
+lf_query_[data_name]( lf_Size_t const lfChannel, lf_Descriptor_t const * const lfDesc );
+```
+
 ## Demonstration
 
 Considering an [Elphel](http://www3.elphel.com/) camera device implemented in the standard storage structure with MAC address _AA:BB:CC:DD:EE:FF_, the following code gives an example of calibration data access through _libfastcal_ and a standard data structure mount point _/data/_ : 
