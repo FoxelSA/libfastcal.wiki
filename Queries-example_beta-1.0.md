@@ -6,7 +6,7 @@ Moreover, the calibration key/value-file has to be located as defined by the Fox
 
 ## Prototypes
 
-Depending on queried calibration data, the method prototype is different. Considering query on calibration data that does not correspond to a sensor the prototype is : 
+Depending on queried calibration data, the method prototype is different. Considering query on calibration data that does not belong to a camera sensor : 
 
 ```c
 lf_query_[data_name]( 
