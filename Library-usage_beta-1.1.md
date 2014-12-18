@@ -4,13 +4,9 @@ This page is dedicated to library usage that is linkded with compilation options
 
 ## Advanced compilation options
 
-By default, library compilation trigger static library building. Shared library can be built remplacing the following line in the _Version_ file : 
+By default, library compilation trigger static library building. Shared library can be built by editing the following line in the _Version_ file : 
 
-    STATIC=true
-
-by the following line : 
-
-    STATIC=false
+    STATIC=[true|false]
 
 In both cases, the installation copies the library header files in the following directory : 
 
