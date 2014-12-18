@@ -18,7 +18,7 @@ where _X_, _Y_ and _Z_ are the major, minor and revision increments, revision in
 
 ## Library usage
 
-After library installation, its usage involves library main header inclusion in module that uses the library : 
+After library installation, its usage involves library main header inclusion in client modules : 
 
 ```c
 # include <example-all.[h|hpp]>
