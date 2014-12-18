@@ -20,7 +20,7 @@ where _X_, _Y_ and _Z_ are the major, minor and revision increments, revision in
 
     /usr/lib/libexample.[a|so].X.Y.Z
 
-Contrary to the _OPENMP_ flag, the _STATIC_ flag is of course not broadcasted to the sub-modules.
+Contrary to the OpenMP flag, the static flag is of course not broadcasted to the sub-modules.
 
 ## Library usage
 
