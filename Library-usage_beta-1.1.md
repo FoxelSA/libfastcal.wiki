@@ -4,7 +4,7 @@ This page is dedicated to library usage that is linkded with and advanced compil
 
 ## Advanced compilation options
 
-By default, library compilation trigger static library building. Shared library can be built remplacing the line in the _Version_ file : 
+By default, library compilation trigger static library building. Shared library can be built remplacing the following line in the _Version_ file : 
 
     STATIC=true
 
@@ -16,9 +16,11 @@ In both cases, the installation copies the library header files in the following
 
     /usr/include/example/X.Y.Z
 
-where _X_, _Y_ and _Z_ are the major, minor and revision increments. Revision increment is omitted when zero. The library itself is installed in : 
+where _X_, _Y_ and _Z_ are the major, minor and revision increments, revision increment being omitted when zero. The library itself is installed in : 
 
     /usr/lib/libexample.[a|so].X.Y.Z
+
+Contrary to the _OPENMP_ flag, the _STATIC_ flag is of course not broadcasted to the sub-modules.
 
 ## Library usage
 
