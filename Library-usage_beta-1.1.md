@@ -47,3 +47,5 @@ This way of linking the library is due to the _soname_ of the builded shared lib
 soft link have to be manually set : 
 
     ln -sf /usr/lib/libexample.[a|so].X.Y.Z /usr/lib/libexample.[a|so]
+
+These practices can differs from a distribution to another.
