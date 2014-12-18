@@ -21,16 +21,10 @@ where _X_, _Y_ and _Z_ are the major, minor and revision increments, revision in
 After library installation, its usage involves library main header inclusion in module that uses the library : 
 
 ```c
-# include <example-all.h>
+# include <example-all.[h|hpp]>
 ```
 
-for _C_ library and : 
-
-```cpp
-# include <example-all.hpp>
-```
-
-for _C++_ libaries. The compilation of a _C_ library client code is made as follows : 
+depending on _C_ or _C++_ library. The compilation of a _C_ library client code is made as follows : 
 
     gcc -o client client.c -l:libexample.[a|so].X.Y.Z
 
