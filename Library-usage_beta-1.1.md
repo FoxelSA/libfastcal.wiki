@@ -8,7 +8,15 @@ By default, library compilation trigger static library building. Shared library 
 
     STATIC=true
 
-by
+by the following line : 
 
     STATIC=false
+
+In both cases, the installation copies the library header files in the following directory : 
+
+    /usr/include/example/X.Y.Z
+
+where _X_, _Y_ and _Z_ are the major, minor and revision increments. Revision increment is omitted when zero. The library itself is installed in : 
+
+    /usr/lib/libexample.[a|so].X.Y.Z
 
