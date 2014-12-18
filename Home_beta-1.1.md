@@ -46,3 +46,5 @@ To install or uninstall the binaries on the local computer, use the commands :
 
     # make install
     # make uninstall
+
+Note that if the _OPENMP=false_ flag is given it is broadcasted to sub-modules which do the same with their sub-modules.
