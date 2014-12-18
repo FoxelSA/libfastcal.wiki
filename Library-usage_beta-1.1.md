@@ -40,3 +40,10 @@ for _C++_ libaries. The compilation of a _C_ library client code is made as foll
 
     gcc -o client client.c -l:libexample.[a|so].X.Y.Z
 
+This way of linking the library is due to the _soname_ of the builded shared library that is identical to the installation name. In order to use the following compilation line : 
+
+    gcc -o client client.c -lexample
+
+soft link have to be manually set : 
+
+    ln -sf /usr/lib/libexample.[a|so].X.Y.Z /usr/lib/libexample.[a|so]
