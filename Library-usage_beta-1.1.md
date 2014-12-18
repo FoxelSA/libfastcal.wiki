@@ -8,7 +8,7 @@ By default, library compilation trigger static library building. Shared library 
 
     STATIC=[true|false]
 
-In both cases, the installation copies the library header files in the following directory : 
+setting the _static_ flag to _false_. In both cases, the installation copies the library header files in the following directory : 
 
     /usr/include/example/X.Y.Z
 
