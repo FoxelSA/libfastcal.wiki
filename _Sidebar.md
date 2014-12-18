@@ -7,7 +7,7 @@
 
 &nbsp; Section : Library usage
 
- * [Library usage and compilation option](Library usage]
+ * [Library usage](Library usage)
 
 &nbsp; Development : logs
 
