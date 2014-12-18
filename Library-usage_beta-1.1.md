@@ -20,3 +20,5 @@ where _X_, _Y_ and _Z_ are the major, minor and revision increments. Revision in
 
     /usr/lib/libexample.[a|so].X.Y.Z
 
+## Library usage
+
