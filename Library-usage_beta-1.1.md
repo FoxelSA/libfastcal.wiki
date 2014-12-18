@@ -28,12 +28,12 @@ depending on _C_ or _C++_ library. The compilation of a _C_ library client code 
 
     gcc -o client client.c -l:libexample.[a|so].X.Y.Z
 
-This way of linking the library is due to the _soname_ of the builded shared library that is identical to the installation name. In order to use the following compilation line : 
+This way of linking the library is due to the _soname_ of the builded shared library that is identical to the installation name. In order to use standard linkage specification : 
 
     gcc -o client client.c -lexample
 
-soft link have to be manually set : 
+the following soft link has to be created : 
 
     ln -sf /usr/lib/libexample.[a|so].X.Y.Z /usr/lib/libexample.[a|so]
 
-These practices can differs from a distribution to another.
+Those practices of library versioning can differ from a distribution to another.
