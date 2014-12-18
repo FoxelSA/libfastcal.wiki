@@ -2,7 +2,7 @@
 
 This page is dedicated to library usage that is linkded with compilation options. This page contains a generic documentation that apply for several FOXEL developments.
 
-## Advanced compilation options
+## Compilation options
 
 By default, library compilation trigger static library building. Shared library can be built by editing the following line in the _Version_ file : 
 
