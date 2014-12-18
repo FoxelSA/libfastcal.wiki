@@ -6,7 +6,7 @@ The _libfastcal_ library provides camera calibration data access in the fastest 
 
 The _libfastcal_ library allows to perform queries on camera calibration data using methods for each data value. The library is built in order to minimize as much as possible the required operations for each value access using caches. The following page gives a demonstration of library usage : 
 
-* [Queries on calibration data](Queries example_beta 1.1)
+* [Queries on calibration data](Queries example)
 
 The library always answer queries using standard units. As a remainder, distance are given in meters, angles in radians and image positions and sizes are provided in pixels.
 
@@ -47,4 +47,4 @@ To install or uninstall the binaries on the local computer, use the commands :
     # make install
     # make uninstall
 
-More compilation options and an overview of library basic usage in client codes is provided by the [library usage](Library usage_beta 1.1) page.
+More compilation options and an overview of library basic usage in client codes is provided by the [library usage](Library usage) page.
