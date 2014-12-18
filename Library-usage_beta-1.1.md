@@ -24,3 +24,16 @@ Contrary to the _openmp_ flag, the _static_ flag is not broadcasted to library s
 
 ## Library usage
 
+After library installation, its usage involves library main header inclusion in module that uses the library : 
+
+```c
+# include <example-all.h>
+```
+
+for _C_ library and : 
+
+```c++
+# include <example-all.hpp>
+```
+
+for _C++_ libaries.
