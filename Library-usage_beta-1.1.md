@@ -32,7 +32,7 @@ After library installation, its usage involves library main header inclusion in 
 
 for _C_ library and : 
 
-```c++
+```cpp
 # include <example-all.hpp>
 ```
 
