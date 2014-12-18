@@ -32,10 +32,11 @@ After library installation, its usage involves library main header inclusion in 
 
 for _C_ library and : 
 
-    ```cpp
-    # include <example-all.hpp>
-    ```
+```cpp
+# include <example-all.hpp>
+```
 
-for _C++_ libaries. The compilation of the library client code is made as follows : 
+for _C++_ libaries. The compilation of a _C_ library client code is made as follows : 
 
-    
+    gcc -o client client.c -l:libexample.[a|so].X.Y.Z
+
