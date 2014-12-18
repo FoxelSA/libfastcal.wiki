@@ -28,7 +28,7 @@ depending on _C_ or _C++_ library. The compilation of a _C_ library client code 
 
     gcc -o client client.c -l:libexample.[a|so].X.Y.Z
 
-This way of linking the library is due to the _soname_ of the builded shared library that is identical to the installation name. In order to use standard linkage specification : 
+This way of linking the library is due to the _soname_ of the built shared library that is identical to the installation name. In order to use standard linkage specification : 
 
     gcc -o client client.c -lexample
 
