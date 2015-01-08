@@ -12,7 +12,7 @@ The library always answer queries using standard units. As a remainder, distance
 
 ## Development
 
-The _libfastcal_ current release is 1.1 (v1.1). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libfastcal_ current release is 1.1.1 (v1.1.1). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
@@ -24,7 +24,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/libfastcal.git --recursive
     $ cd libfastcal
-    $ git checkout v1.1
+    $ git checkout v1.1.1
 
 To build sub-modules and binaries with make, use the command : 
 
