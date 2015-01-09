@@ -16,6 +16,10 @@ The _libfastcal_ current release is 1.1.1 (v1.1.1). The master branch contains t
 
 ## Dependencies
 
+The _libfastcal_ comes with the following package (Ubuntu 14.04 LTS) dependencies : 
+
+* __build-essential__
+
 Documentation is built using doxygen.
 
 ## Compilation
