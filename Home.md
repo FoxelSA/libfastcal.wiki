@@ -12,7 +12,7 @@ The library always answer queries using standard units. As a remainder, distance
 
 ## Development
 
-The _libfastcal_ current release is 1.1.2 (v1.1.2). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libfastcal_ current release is 1.1.3 (v1.1.3). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
