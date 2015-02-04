@@ -28,7 +28,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/libfastcal.git --recursive
     $ cd libfastcal
-    $ git checkout v1.1.2
+    $ git checkout v1.1.3
 
 To build sub-modules and binaries with make, use the command : 
 
