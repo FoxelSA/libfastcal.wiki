@@ -57,6 +57,7 @@ lf_Char_t * lf_query_[key]( lf_Descriptor_t * lfDesc );
 and the available methods are : 
 
     lf_query_camera                Camera MAC address
+    lf_query_type                  Camera type
     lf_query_model                 Camera model
     lf_query_imu                   Camera IMU device model
     lf_query_gps                   Camera GPS reciever model
