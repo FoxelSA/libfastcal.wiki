@@ -115,5 +115,9 @@ and the implemented methods are :
     lf_query_YPosition             Tile y-position in panorama
     lf_query_pixelCorrectionWidth  Sensor width
     lf_query_pixelCorrectionHeight Sensor height
+    lf_query_hflip                 Boolean value that indicates horizontal symetry necessity
+                                   to retrieve sensor image from raw data
+    lf_query_vflip                 Boolean value that indicates vertical symetry necessity
+                                   to retrieve sensor image from raw data
 
 In case of non-string values, as the descriptor is released, only values that have already been cached through a previous query can still be accessed.
