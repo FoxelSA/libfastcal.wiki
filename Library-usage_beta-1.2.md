@@ -16,7 +16,7 @@ where _X_, _Y_ and _Z_ are the major, minor and revision increments, revision in
 
     /usr/lib/libexample.[a|so].X.Y.Z
 
-Symbolic link edition is left to end user according to its necessities.
+Soft link edition is left to end user according to its necessities.
 
 ## Library usage
 
