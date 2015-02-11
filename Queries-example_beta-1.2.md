@@ -26,6 +26,11 @@ if ( lf_parse( "AA-BB-CC-DD-EE-FF", "/data/", & lfDesc ) == LF_TRUE ) {
     /* Release descriptor */
     lf_release( & lfDesc );
 
+} else {
+
+    /* Unable to access key/value-file */
+    printf( "Unable to create descriptor\n" );
+
 }
 ```
 
