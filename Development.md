@@ -10,7 +10,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 1.1 - Release 1.1 (v1.1)**
 
-* [Home page of release 1.1 (v1.1)](Home)
+* [Home page of release 1.1 (v1.1)](Home_v1.1)
 * [Library usage](Library usage)
 * [Queries example](Queries example)
 
