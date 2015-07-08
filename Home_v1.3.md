@@ -76,5 +76,5 @@ To install or uninstall the binaries on the local computer, use the commands :
     # make uninstall
 
 <p align="justify">
-More compilation options and an overview of library basic usage in client codes is provided by the [library usage](Library usage_v1.3) page.
+More compilation options and an overview of library basic usage in client codes is provided by the <a href="https://github.com/FoxelSA/libfastcal/wiki/Library%20usage_v1.3">library usage</a> page.
 </p>
