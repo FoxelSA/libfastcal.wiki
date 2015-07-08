@@ -147,7 +147,9 @@ and the implemented methods are :
     lf_query_vflip                 Boolean that indicates vertical symetry
                                    necessity to retrieve sensor image from 
                                    raw data
+    lf_query_equirectangularWidth  Sensor width in equirectangular projection
+    lf_query_equirectangularHeight Sensor height in equirectangular projection
 
 <p align="justify">
-In case of non-string values, as the descriptor is released, only values that have already been cached through a previous query can still be accessed.
+In case of non-string values, as the descriptor is released, only values that have already been cached through by a previous query can still be accessed through the descriptor.
 </p>
