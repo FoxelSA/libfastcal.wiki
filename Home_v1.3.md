@@ -7,7 +7,7 @@ The <i>libfastcal</i> library provides camera calibration data access in the fas
 ## Presentation
 
 <p align="justify">
-The <i>libfastcal</i> library allows to perform queries on camera calibration data using methods for each data value. The library is built in order to minimize as much as possible the required operations for each value access using caches. The following page gives a demonstration of library usage : 
+The <i>libfastcal</i> library allows to perform queries on camera calibration data using methods for each data value. The library is built in order to decrease as much as possible the required operations for each value access using caches. The following page gives a demonstration of library usage : 
 </p>
 
 * [Queries on calibration data](Queries example_v1.3)
