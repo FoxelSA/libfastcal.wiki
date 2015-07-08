@@ -2,6 +2,12 @@
 
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
+**Beta 1.3**
+
+* [Home page of release 1.3 (v.3)(Home)
+* [Library usage](Library usage_v1.3)
+* [Queries example](Queries example_v1.3)
+
 **Beta 1.2 - Release 1.2 (v1.2)**
 
 * [Home page of release 1.2 (v1.2)](Home)
