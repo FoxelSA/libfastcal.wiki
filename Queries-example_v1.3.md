@@ -142,10 +142,10 @@ and the implemented methods are :
     lf_query_pixelCorrectionWidth  Sensor width
     lf_query_pixelCorrectionHeight Sensor height
     lf_query_hflip                 Boolean that indicates horizontal symetry
-                                   necessity to retrieve sensor image from 
+                                   required to retrieve sensor image from 
                                    raw data
     lf_query_vflip                 Boolean that indicates vertical symetry
-                                   necessity to retrieve sensor image from 
+                                   required to retrieve sensor image from 
                                    raw data
     lf_query_equirectangularWidth  Sensor width in equirectangular projection
     lf_query_equirectangularHeight Sensor height in equirectangular projection
