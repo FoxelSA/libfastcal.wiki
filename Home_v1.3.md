@@ -25,7 +25,7 @@ The <i>libfastcal</i> current release is 1.3 (v1.3). The master branch contains 
 ## Dependencies
 
 <p align="justify">
-The _libfastcal_ comes with the following package (Ubuntu 14.04 LTS) dependencies : 
+The <i>libfastcal</i> comes with the following package (Ubuntu 14.04 LTS) dependencies : 
 </p>
 
 * __build-essential__
