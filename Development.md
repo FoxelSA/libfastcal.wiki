@@ -4,7 +4,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 1.3**
 
-* [Home page of release 1.3 (v.3)](Home)
+* [Home page of release 1.3 (v.3)](Home_v1.3)
 * [Library usage](Library usage_v1.3)
 * [Queries example](Queries example_v1.3)
 
