@@ -7,7 +7,7 @@ This page gives an example of usage of <i>libfastcal</i> for calibration data ac
 ## Demonstration
 
 <p align="justify">
-One considers an <a href="http://www3.elphel.com/">Elphel</a> camera device with MAC address <i>AA:BB:CC:DD:EE:FF</i> and a standard storage structure mounted on <i>/data/</i>. The following <i>C</i> code shows how to create the key/value-file descriptor and how to perform queries : 
+One considers an <a href="http://www3.elphel.com/">Elphel</a> camera device with <i>MAC</i> address <i>AA:BB:CC:DD:EE:FF</i> and a standard storage structure mounted on <i>/data/</i>. The following <i>C</i> code shows how to create the key/value-file descriptor and how to perform queries : 
 </p>
 
 ```c
