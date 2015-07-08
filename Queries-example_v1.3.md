@@ -1,10 +1,14 @@
 ## Overview
 
-This page gives an example of usage of _libfastcal_ for calibration data access. In order to perform queries on data, the library has to load the key/value-file that contains the calibration data. The library builds the key/value-file descriptor that is required by the query methods. When queries are done, the library provides a function to release the descriptor.
+<p align="justify">
+This page gives an example of usage of <i>libfastcal</i> for calibration data access. In order to perform queries on data, the library has to load the key/value-file that contains the calibration data. The library builds the key/value-file descriptor that is required by the query methods. When queries are done, the library provides a function to release the descriptor.
+</p>
 
 ## Demonstration
 
-One considers an [Elphel](http://www3.elphel.com/) camera device with MAC address _AA:BB:CC:DD:EE:FF_ and a standard storage structure mounted on _/data/_. The following _C_ code shows how to create the key/value-file descriptor and how to perform queries : 
+<p align="justify">
+One considers an <a href="http://www3.elphel.com/">Elphel</a> camera device with MAC address <i>AA:BB:CC:DD:EE:FF</i> and a standard storage structure mounted on <i>/data/</i>. The following <i>C</i> code shows how to create the key/value-file descriptor and how to perform queries : 
+</p>
 
 ```c
 /* Key/value-file descriptor */
@@ -34,11 +38,15 @@ if ( lf_parse( "AA-BB-CC-DD-EE-FF", "/data/", & lfDesc ) == LF_TRUE ) {
 }
 ```
 
+<p align="justify">
 When queries are done, the descriptor release function is called to unallocate memory. If the descriptor release is not performed, memory leaks are expected.
+</p>
 
 ## Implemented methods
 
-Depending on queried calibration data value, the method prototypes are slightly different. This section provides the list of implemented methods and their prototype. So as to better understand this section, the following library _typedefs_ are remainded : 
+<p align="justify">
+Depending on queried calibration data value, the method prototypes are slightly different. This section provides the list of implemented methods and their prototype. So as to better understand this section, the following library <i>typedefs</i> are remainded : 
+</p>
 
 ```c
 typedef unsigned char lf_Char_t;
@@ -48,13 +56,17 @@ typedef long int      lf_Size_t;
 
 ### Camera string values
 
+<p align="justify">
 For query on string values, the method prototype is : 
+</p>
 
 ```c
 lf_Char_t * lf_query_[key]( lf_Descriptor_t * lfDesc );
 ```
 
+<p align="justify">
 and the available methods are : 
+</p>
 
     lf_query_camera                Camera MAC address
     lf_query_type                  Camera type
@@ -62,30 +74,40 @@ and the available methods are :
     lf_query_imu                   Camera IMU device model
     lf_query_gps                   Camera GPS reciever model
 
+<p align="justify">
 As descriptor is released, pointers provided by those methods are invalid and should not be used anymore.
+</p>
 
 ### Camera integer values
 
+<p align="justify">
 In this case, the prototype is : 
+</p>
 
 ```c
 lf_Size_t lf_query_[key]( lf_Descriptor_t * lfDesc );
 ```
 
+<p align="justify">
 and the available methods are : 
+</p>
 
     lf_query_modules               Camera modules count
     lf_query_channels              Camera sensors count
 
 ### Sensor floating point values
 
+<p align="justify">
 In this case, the methods expect the sensor index : 
+</p>
 
 ```c
 lf_Real_t lf_query_[key]( lf_Size_t lfChannel, lf_Descriptor_t * lfDesc );
 ```
 
+<p align="justify">
 and the methods list is : 
+</p>
 
     lf_query_focalLength           Sensor lense focal length
     lf_query_azimuth               Sight azimuth angle
@@ -101,13 +123,17 @@ and the methods list is :
 
 ### Sensor integer values 
 
+<p align="justify">
 The prototype of these methods is simply : 
+</p>
 
 ```c
 lf_Size_t lf_query_[key]( lf_Size_t lfChannel, lf_Descriptor_t * lfDesc );
 ```
 
+<p align="justify">
 and the implemented methods are : 
+</p>
 
     lf_query_ImageFullWidth        Equirectangular panorama width
     lf_query_ImageFullLength       Equirectangular panorama height
@@ -122,4 +148,6 @@ and the implemented methods are :
                                    necessity to retrieve sensor image from 
                                    raw data
 
+<p align="justify">
 In case of non-string values, as the descriptor is released, only values that have already been cached through a previous query can still be accessed.
+</p>
