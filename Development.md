@@ -11,8 +11,8 @@ This page gives access to development history. It gives the added features docum
 **Beta 1.2 - Release 1.2 (v1.2)**
 
 * [Home page of release 1.2 (v1.2)](Home)
-* [Library usage](Library usage)
-* [Queries example](Queries example)
+* [Library usage](Library usage_v1.2)
+* [Queries example](Queries example_v1.2)
 
 **Beta 1.1 - Release 1.1 (v1.1)**
 
