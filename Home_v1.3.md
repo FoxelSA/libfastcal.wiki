@@ -19,7 +19,7 @@ The library always answer queries using standard units. As a remainder, distance
 ## Development
 
 <p align="justify">
-The <i>libfastcal</i> current release is 1.3 (v1.3). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The <i>libfastcal</i> current release is 1.3 (v1.3). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/libfastcal/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
 </p>
 
 ## Dependencies
